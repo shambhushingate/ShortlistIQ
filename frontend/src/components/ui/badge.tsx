@@ -1,0 +1,14 @@
+import { HTMLAttributes } from "react";
+import { cn } from "@/lib/utils";
+
+export function Badge({ className, ...props }: HTMLAttributes<HTMLSpanElement>) {
+  return (
+    <span
+      className={cn(
+        "inline-flex rounded-full bg-brand-50 px-2.5 py-1 text-xs font-semibold text-brand-600 dark:bg-brand-500/20 dark:text-brand-50",
+        className
+      )}
+      {...props}
+    />
+  );
+}

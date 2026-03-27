@@ -1,0 +1,14 @@
+import { InputHTMLAttributes } from "react";
+import { cn } from "@/lib/utils";
+
+export function Input({ className, ...props }: InputHTMLAttributes<HTMLInputElement>) {
+  return (
+    <input
+      className={cn(
+        "h-10 w-full rounded-xl border border-slate-200 bg-white px-3 text-sm outline-none ring-brand-500 transition focus:ring-2 dark:border-slate-700 dark:bg-slate-900",
+        className
+      )}
+      {...props}
+    />
+  );
+}
